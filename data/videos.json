@@ -1,8 +1,39 @@
 [
   {
-    "title": "[Video title]",
+    "title": "spring",
     "url": "https://youtu.be/oyscLON6pF0",
-    "year": "",
-    "duration": ""
-  }
+    "year": "2026",
+    "duration": "2 minutes"
+  },
+   {
+    "title": "los angeles",
+    "url": "https://youtu.be/sg69i-Fvb9Q?si=uIIyXORCQ90I2OXG",
+    "year": "2026",
+    "duration": "3 minutes"
+  },  {
+    "title": "summer",
+    "url": "https://youtu.be/M0vi8JS35sY?si=BleEhC8_ozqqWcZc",
+    "year": "2025",
+    "duration": "3 minutes"
+  },  {
+    "title": "lucerne",
+    "url": "https://youtu.be/-_3sR4Hvicw?si=Z-HlhvYZGckInLdr",
+    "year": "2024",
+    "duration": "2 minutes"
+  },  {
+    "title": "tokyo",
+    "url": "https://youtu.be/Xm5qZtlrbM4?si=B-uJRZ0ucN0FoSG8",
+    "year": "2023",
+    "duration": "3 minutes"
+  },  {
+    "title": "shanghai",
+    "url": "https://youtu.be/qGDIfyAbS8Y?si=icj5pOv9Rn2mZd6A",
+    "year": "2023",
+    "duration": "3 minutes"
+  },  {
+    "title": "the start",
+    "url": "https://youtu.be/aJx4b2hZVek?si=IZAYZAUOqf5f5_O5",
+    "year": "2023",
+    "duration": "7 minutes"
+  } 
 ]

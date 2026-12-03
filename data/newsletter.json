@@ -1,9 +1,9 @@
 {
-  "name": "[Newsletter name]",
-  "description": "[One line on what the newsletter is about.]",
-  "url": "",
+  "name": "Redacted",
+  "description": "concept curation & compilation",
+  "url": "https://kajaredacted.substack.com/",
   "latest": {
-    "title": "[Latest post title]",
+    "title": "",
     "date": "",
     "url": "",
     "image": ""
