@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Writing — Kaja</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="index.html">Kaja</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="writing.html" aria-current="page">Writing</a>
+    <a href="videos.html">Videos</a>
+    <a href="photography.html">Photography</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <svg class="rings" aria-hidden="true" viewBox="0 0 600 600">
+    <circle cx="300" cy="300" r="280" fill="#F1D9DF"/>
+    <circle cx="300" cy="300" r="200" fill="#EDCAD4"/>
+    <circle cx="300" cy="300" r="140" fill="#F6E7EA"/>
+    <line x1="70" y1="250" x2="530" y2="250" stroke="#3A2433" stroke-width="0.8" opacity="0.3"/>
+    <line x1="50" y1="290" x2="550" y2="290" stroke="#3A2433" stroke-width="0.8" opacity="0.3"/>
+    <line x1="50" y1="330" x2="550" y2="330" stroke="#3A2433" stroke-width="0.8" opacity="0.3"/>
+    <line x1="70" y1="370" x2="530" y2="370" stroke="#3A2433" stroke-width="0.8" opacity="0.3"/>
+    <circle cx="470" cy="130" r="18" fill="#2E3A6B" opacity="0.85"/>
+    <circle cx="150" cy="470" r="11" fill="#C9577A" opacity="0.7"/>
+  </svg>
+  <h1>Writing</h1>
+  <p class="label">Newsletter · Essays</p>
+</section>
+
+<main class="main--narrow">
+  <!-- Filled from data/newsletter.json -->
+  <section class="newsletter" data-list="newsletter" aria-labelledby="newsletter-name"></section>
+
+  <h2 class="section-heading">Essays &amp; publications</h2>
+  <!-- Filled from data/publications.json -->
+  <ul class="link-list" data-list="publications"></ul>
+</main>
+
+<footer class="site-footer">© 2026 Kaja</footer>
+</body>
+</html>

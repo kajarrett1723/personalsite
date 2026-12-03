@@ -1,0 +1,11 @@
+{
+  "name": "[Newsletter name]",
+  "description": "[One line on what the newsletter is about.]",
+  "url": "",
+  "latest": {
+    "title": "[Latest post title]",
+    "date": "",
+    "url": "",
+    "image": ""
+  }
+}

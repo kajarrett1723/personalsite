@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videos — Kaja</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="index.html">Kaja</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="writing.html">Writing</a>
+    <a href="videos.html" aria-current="page">Videos</a>
+    <a href="photography.html">Photography</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<!-- Fixed in place while the page scrolls; position/size: --video-rings-* in site.css -->
+<svg class="fixed-rings" aria-hidden="true" viewBox="0 0 600 600">
+  <circle cx="300" cy="300" r="280" fill="#F1D9DF"/>
+  <circle cx="300" cy="300" r="150" fill="#F6E7EA"/>
+  <circle cx="300" cy="300" r="175" fill="none" stroke="#E2AFC0" stroke-width="1"/>
+  <circle cx="300" cy="300" r="205" fill="none" stroke="#E2AFC0" stroke-width="1"/>
+  <circle cx="300" cy="300" r="235" fill="none" stroke="#E2AFC0" stroke-width="1"/>
+  <path d="M60 300 A240 240 0 0 1 300 60" fill="none" stroke="#3A2433" stroke-width="0.8" opacity="0.35"/>
+  <circle cx="480" cy="455" r="20" fill="#2E3A6B" opacity="0.85"/>
+  <circle cx="125" cy="150" r="10" fill="#C9577A" opacity="0.7"/>
+</svg>
+
+<section class="hero hero--open above-rings">
+  <h1>Videos</h1>
+  <p class="label">[A short line about your films]</p>
+</section>
+
+<main class="main--wide">
+  <!-- Filled from data/videos.json -->
+  <div class="video-grid" data-list="videos"></div>
+</main>
+
+<footer class="site-footer">© 2026 Kaja</footer>
+</body>
+</html>
