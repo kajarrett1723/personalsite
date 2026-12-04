@@ -1,10 +1,52 @@
 [
   {
-    "title": "[Series title]",
-    "place": "",
+    "title": "Collages",
+    "year": "Ongoing",
+    "photos": [
+      { "src": "images/media/collage/collage-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/collage/collage-02.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/collage/collage-03.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/collage/collage-04.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/collage/collage-05.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/collage/collage-06.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/collage/collage-07.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/collage/collage-08.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/collage/collage-09.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/collage/collage-10.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
+    ]
+  },
+    {
+    "title": "PARTS",
+    "place": "Parcel Art",
     "year": 2026,
     "photos": [
       { "src": "images/media/series-name/piece-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
+    ]
+  },
+  {
+    "title": "Scans",
+    "year": "2026",
+    "photos": [
+      { "src": "images/media/scans/scan-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-02.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-03.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-04.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-05.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-06.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-07.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-08.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-09.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
+    ]
+  },
+    {
+    "title": "Linocuts",
+    "place": "Parcel Art",
+    "year": 2022,
+    "photos": [
+      { "src": "images/media/lino/lino-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/lino/lino-02.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/lino/lino-03.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/lino/lino-04.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
     ]
   }
 ]
