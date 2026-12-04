@@ -1,6 +1,19 @@
 [
+    {
+    "title": "Tokyo & Kyoto",
+    "place": "Japan",
+    "year": 2023,
+    "cover": "images/photos/japan/japan-03.jpg",
+    "photos": [
+      { "src": "images/photos/japan/japan-01.jpg", "alt": "Tokyo Tower" },
+      { "src": "images/photos/japan/japan-02.jpg", "alt": "Car" },
+      { "src": "images/photos/japan/japan-03.jpg", "alt": "Bike" },
+      { "src": "images/photos/japan/japan-04.jpg", "alt": "Kyoto" },
+      { "src": "images/photos/japan/japan-05.jpg", "alt": "Kyoto Gardens" }
+    ]
+  },
   {
-    "title": "London",
+    "title": "London, Brighton & Cornwall",
     "place": "England, UK",
     "year": 2022,
     "cover": "images/photos/london/london-01.jpg",
