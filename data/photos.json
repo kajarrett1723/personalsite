@@ -1,5 +1,62 @@
 [
   {
+    "title": "Chicago",
+    "place": "Chicago, IL",
+    "year": 2026,
+    "cover": "images/photos/chicago/chi-05.jpg",
+    "photos": [
+      { "src": "images/photos/chicago/chi-01.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-02.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-03.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-04.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-05.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/chicago/chi-06.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/chicago/chi-07.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/chicago/chi-08.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/chicago/chi-09.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/chicago/chi-10.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/chicago/chi-11.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/chicago/chi-12.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/chicago/chi-13.jpg", "alt": "Tokyo" }
+    ]
+  },
+  {
+    "title": "Bordeaux & Paris",
+    "place": "Paris, FR",
+    "year": 2025,
+    "cover": "images/photos/france/france-05.jpg",
+    "photos": [
+      { "src": "images/photos/france/france-05.jpg", "alt": "Bordeaux & Paris" },
+      { "src": "images/photos/france/france-06.jpg", "alt": "Bordeaux & Paris" },
+      { "src": "images/photos/france/france-07.jpg", "alt": "Bordeaux & Paris" },
+      { "src": "images/photos/france/france-08.jpg", "alt": "Bordeaux & Paris" },
+      { "src": "images/photos/france/france-09.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/france/france-10.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/france/france-11.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/france/france-14.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/france/france-15.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/france/france-01.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/france/france-19.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/france/france-20.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/france/france-21.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/france/france-04.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/france/france-22.jpg", "alt": "Tokyo" }  
+    ]
+  },
+  {
+    "title": "Bilbao",
+    "place": "Bilbao, ES",
+    "year": 2025,
+    "cover": "images/photos/bilbao/bilbao-04.jpg",
+    "photos": [
+      { "src": "images/photos/bilbao/bilbao-01.jpg", "alt": "Bilbao" },
+      { "src": "images/photos/bilbao/bilbao-02.jpg", "alt": "Bilbao" },
+      { "src": "images/photos/bilbao/bilbao-03.jpg", "alt": "Bilbao" },
+      { "src": "images/photos/bilbao/bilbao-04.jpg", "alt": "Bilbao" },
+      { "src": "images/photos/bilbao/bilbao-05.jpg", "alt": "Bilbao" }
+    ]
+  },
+  {
     "title": "Durham, Chicago & NYC",
     "place": "United States",
     "year": 2024,
@@ -18,7 +75,11 @@
       { "src": "images/photos/usa/durham-12.jpg", "alt": "Durham" },
       { "src": "images/photos/usa/durham-13.jpg", "alt": "Durham" },
       { "src": "images/photos/usa/durham-14.jpg", "alt": "Durham" },
-      { "src": "images/photos/usa/durham-15.jpg", "alt": "Durham" }
+      { "src": "images/photos/usa/durham-16.jpg", "alt": "Durham" },
+      { "src": "images/photos/usa/durham-15.jpg", "alt": "Durham" },
+      { "src": "images/photos/usa/durham-17.jpg", "alt": "Durham" },
+      { "src": "images/photos/usa/durham-18.jpg", "alt": "Durham" },
+      { "src": "images/photos/usa/durham-19.jpg", "alt": "Durham" }
     ]
   },
   {
