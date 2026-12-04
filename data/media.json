@@ -1,6 +1,6 @@
 [
   {
-    "title": "Collages",
+    "title": "Collage",
     "year": "Ongoing",
     "photos": [
       { "src": "images/media/collage/collage-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
@@ -28,7 +28,7 @@
     ]
   },
   {
-    "title": "Scans",
+    "title": "Scan",
     "year": "2026",
     "photos": [
       { "src": "images/media/scans/scan-09.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
@@ -43,7 +43,7 @@
     ]
   },
   {
-    "title": "Linocuts",
+    "title": "Linocut",
     "place": "Parcel Art",
     "year": 2022,
     "photos": [
