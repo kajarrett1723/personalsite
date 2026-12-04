@@ -1,0 +1,10 @@
+[
+  {
+    "title": "[Series title]",
+    "place": "",
+    "year": 2026,
+    "photos": [
+      { "src": "images/media/series-name/piece-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
+    ]
+  }
+]

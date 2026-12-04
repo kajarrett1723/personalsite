@@ -228,6 +228,7 @@ const renderers = {
   publications: renderPublications,
   videos: renderVideos,
   photos: renderPhotos,
+  media: renderPhotos,
 };
 
 document.querySelectorAll('[data-list]').forEach(async (root) => {

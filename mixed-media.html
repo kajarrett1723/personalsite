@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mixed media — Kaja</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="site-name" href="index.html">Kaja</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="writing.html">Writing</a>
+    <a href="videos.html">Videos</a>
+    <a href="photography.html">Photography</a>
+    <a href="mixed-media.html" aria-current="page">Mixed media</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<!-- Big, faded rings that stay put while the page scrolls (same as Videos) -->
+<svg class="fixed-rings" aria-hidden="true" viewBox="0 0 600 600">
+  <circle cx="300" cy="300" r="280" fill="#F1D9DF"/>
+  <circle cx="300" cy="300" r="210" fill="#EDCAD4"/>
+  <circle cx="300" cy="300" r="150" fill="#F6E7EA"/>
+  <circle cx="300" cy="300" r="245" fill="none" stroke="#E2AFC0" stroke-width="1"/>
+  <path d="M120 430 L300 110 L480 430 Z" fill="none" stroke="#3A2433" stroke-width="0.8" opacity="0.3"/>
+  <rect x="440" y="120" width="22" height="22" fill="#C9577A" opacity="0.6"/>
+  <rect x="462" y="142" width="22" height="22" fill="#C9577A" opacity="0.35"/>
+  <circle cx="150" cy="170" r="20" fill="#2E3A6B" opacity="0.85"/>
+  <circle cx="455" cy="470" r="10" fill="#C9577A" opacity="0.7"/>
+</svg>
+
+<section class="hero hero--open above-rings">
+  <h1>Mixed media</h1>
+  <p class="label">[A short line about this work]</p>
+</section>
+
+<main class="main--wide">
+  <!-- Filled from data/media.json; each tile opens its own gallery -->
+  <div class="photo-grid photo-grid--wide" data-list="media"></div>
+</main>
+
+<footer class="site-footer">© 2026 Kaja</footer>
+</body>
+</html>

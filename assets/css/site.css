@@ -439,6 +439,8 @@ main {
 }
 
 .photo-open img { width: 100%; height: 100%; object-fit: cover; }
+.photo-grid--wide { grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
+.photo-grid--wide .photo-open { aspect-ratio: 3 / 2; }
 .photo-grid figcaption { padding-top: 12px; display: flex; flex-direction: column; gap: 2px; }
 .series-title { font-family: var(--serif); font-size: 24px; line-height: 1.2; }
 .series-meta { font-size: 13px; letter-spacing: 0.08em; color: var(--muted); }
