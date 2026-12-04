@@ -18,9 +18,13 @@
     {
     "title": "PARTS",
     "place": "Parcel Art",
+    "cover": "images/media/parts/part-03.jpeg",
     "year": 2026,
     "photos": [
-      { "src": "images/media/series-name/piece-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
+      { "src": "images/media/parts/part-01.jpeg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/parts/part-02.jpeg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/parts/part-03.jpeg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/parts/part-04.jpeg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
     ]
   },
   {
