@@ -38,7 +38,22 @@
       { "src": "images/media/scans/scan-09.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
     ]
   },
-    {
+      {
+    "title": "Zine",
+    "year": 2023,
+    "photos": [
+      { "src": "images/media/zine/zine-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/zine/zine-02.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/zine/zine-03.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/zine/zine-04.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/zine/zine-05.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/zine/zine-06.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/zine/zine-07.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/zine/zine-08.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/zine/zine-09.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
+    ]
+  },
+  {
     "title": "Linocuts",
     "place": "Parcel Art",
     "year": 2022,
