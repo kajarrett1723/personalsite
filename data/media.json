@@ -31,30 +31,15 @@
     "title": "Scans",
     "year": "2026",
     "photos": [
-      { "src": "images/media/scans/scan-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-02.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-03.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-04.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-05.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-06.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-07.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-08.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-09.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
-    ]
-  },
-      {
-    "title": "Zine",
-    "year": 2023,
-    "photos": [
-      { "src": "images/media/zine/zine-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/zine/zine-02.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/zine/zine-03.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/zine/zine-04.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/zine/zine-05.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/zine/zine-06.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/zine/zine-07.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/zine/zine-08.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/zine/zine-09.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
+      { "src": "images/media/scans/scan-09.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-01.jpeg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-02.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-03.jpeg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-04.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-05.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-06.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-07.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
+      { "src": "images/media/scans/scan-08.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
     ]
   },
   {
