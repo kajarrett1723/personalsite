@@ -1,5 +1,27 @@
 [
-    {
+  {
+    "title": "New York",
+    "place": "New York, NY",
+    "year": 2026,
+    "cover": "images/photos/newyork/ny-05.jpg",
+    "photos": [
+      { "src": "images/photos/newyork/ny-01.jpg", "alt": "NYC" },
+      { "src": "images/photos/newyork/ny-04.jpg", "alt": "NYC" },
+      { "src": "images/photos/newyork/ny-05.jpg", "alt": "Ithaca" },
+      { "src": "images/photos/newyork/ny-06.jpg", "alt": "NYC" },
+      { "src": "images/photos/newyork/ny-07.jpg", "alt": "NYC" },
+      { "src": "images/photos/newyork/ny-08.jpg", "alt": "Ithaca" },
+      { "src": "images/photos/newyork/ny-09.jpg", "alt": "Ithaca" },
+      { "src": "images/photos/newyork/ny-10.jpg", "alt": "NYC" },
+      { "src": "images/photos/newyork/ny-11.jpg", "alt": "NYC" },
+      { "src": "images/photos/newyork/ny-14.jpg", "alt": "NYC" },
+      { "src": "images/photos/newyork/ny-15.jpg", "alt": "NYC" },
+      { "src": "images/photos/newyork/ny-16.jpg", "alt": "NYC" },
+      { "src": "images/photos/newyork/ny-17.jpg", "alt": "Ithaca" },
+      { "src": "images/photos/newyork/ny-18.jpg", "alt": "NYC" }
+    ]
+  },
+  {
     "title": "CROP Designs",
     "place": "Raleigh, NC",
     "year": 2026,
@@ -57,7 +79,28 @@
       { "src": "images/photos/chicago/chi-10.jpg", "alt": "Chicago" },
       { "src": "images/photos/chicago/chi-11.jpg", "alt": "Chicago" },
       { "src": "images/photos/chicago/chi-12.jpg", "alt": "Chicago" },
-      { "src": "images/photos/chicago/chi-13.jpg", "alt": "Chicago" }   
+      { "src": "images/photos/chicago/chi-13.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-14.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-15.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-16.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-17.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-18.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-19.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-20.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-21.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-22.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-23.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-24.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-25.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-26.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-27.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-28.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-29.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-30.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-31.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-32.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-33.jpg", "alt": "Chicago" },
+      { "src": "images/photos/chicago/chi-34.jpg", "alt": "Chicago" }  
     ]
   },
   {
