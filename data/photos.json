@@ -1,8 +1,24 @@
 [
-  { "src": "", "alt": "", "title": "[Series title]", "place": "[Place]", "year": "" },
-  { "src": "", "alt": "", "title": "[Series title]", "place": "[Place]", "year": "" },
-  { "src": "", "alt": "", "title": "[Series title]", "place": "[Place]", "year": "" },
-  { "src": "", "alt": "", "title": "[Series title]", "place": "[Place]", "year": "" },
-  { "src": "", "alt": "", "title": "[Series title]", "place": "[Place]", "year": "" },
-  { "src": "", "alt": "", "title": "[Series title]", "place": "[Place]", "year": "" }
+  {
+    "title": "Paris",
+    "place": "Paris",
+    "year": 2025,
+    "cover": "images/photos/paris/paris-03.jpg",
+    "photos": [
+      { "src": "images/photos/paris/paris-01.jpg", "alt": "Woman reading on a bench by the Seine" },
+      { "src": "images/photos/paris/paris-02.jpg", "alt": "Shop window at dusk", "caption": "Rue des Martyrs" },
+      { "src": "images/photos/paris/paris-03.jpg", "alt": "Rooftops in the snow" }
+    ]
+  },
+  {
+    "title": "New York",
+    "place": "New York, NY",
+    "year": 2021,
+    "cover": "images/photos/new-york/new-york-03.jpg",
+    "photos": [
+      { "src": "images/photos/new-york/new-york-01.jpg", "alt": "Tompkins Square Park" },
+      { "src": "images/photos/new-york/new-york-02.jpg", "alt": "East Village" },
+      { "src": "images/photos/new-york/new-york-03.jpg", "alt": "Looking up" }
+    ]
+  }
 ]

@@ -113,24 +113,42 @@ function renderVideos(root, videos) {
   }));
 }
 
-/* ---------- Photography + gallery overlay ---------- */
+/* ---------- Photography: one tile per series, each opens its own gallery ---------- */
 
-function renderPhotos(root, photos) {
-  if (!photos.length) {
+/* Accepts the series format. An old flat list still works: photos are grouped by title. */
+function toSeries(data) {
+  if (data.length && Array.isArray(data[0].photos)) return data;
+  const groups = new Map();
+  for (const p of data) {
+    const key = p.title || 'Photographs';
+    if (!groups.has(key)) groups.set(key, { title: key, place: p.place, year: p.year, photos: [] });
+    groups.get(key).photos.push(p);
+  }
+  return [...groups.values()];
+}
+
+function renderPhotos(root, data) {
+  const series = toSeries(data).filter((s) => s.photos && s.photos.length);
+  if (!series.length) {
     root.replaceWith(el('p', { class: 'empty' }, 'More soon.'));
     return;
   }
-  const gallery = buildGallery(photos);
-  root.replaceChildren(...photos.map((p, i) =>
-    el('figure', {},
-      el('button', { class: 'photo-open', type: 'button', 'aria-label': `Open “${p.title || 'photo'}” in gallery`, onclick: () => gallery.open(i) },
-        p.src ? el('img', { src: p.src, alt: p.alt || '', loading: 'lazy' }) : 'Photo'),
-      p.title ? el('figcaption', {}, p.title) : null)
-  ));
+  const gallery = buildGallery();
+  root.replaceChildren(...series.map((s) => {
+    const cover = s.cover || s.photos[0].src;
+    const count = `${s.photos.length} ${s.photos.length === 1 ? 'photo' : 'photos'}`;
+    return el('figure', {},
+      el('button', { class: 'photo-open', type: 'button', 'aria-label': `Open ${s.title} (${count})`, onclick: () => gallery.open(s) },
+        cover ? el('img', { src: cover, alt: '', loading: 'lazy' }) : 'Photo'),
+      el('figcaption', {},
+        el('span', { class: 'series-title' }, s.title),
+        el('span', { class: 'series-meta' }, [count, s.place, s.year].filter(Boolean).join(' · '))));
+  }));
 }
 
-function buildGallery(photos) {
-  let index = 0;
+function buildGallery() {
+  let series = null;     // the series currently open
+  let index = 0;         // which photo in it
   let lastFocus = null;
   let touchX = null;
 
@@ -168,23 +186,26 @@ function buildGallery(photos) {
   document.body.append(overlay);
 
   function show(i) {
+    const photos = series.photos;
     const n = photos.length;
-    index = (i + n) % n;
+    index = (i + n) % n;   // wraps around at both ends
     const p = photos[index];
     const pad = (x) => String(x).padStart(2, '0');
     count.textContent = `${pad(index + 1)} / ${pad(n)}`;
     imageSlot.replaceChildren(p.src
       ? el('img', { class: 'gallery-image', src: p.src, alt: p.alt || '' })
       : el('div', { class: 'gallery-image' }));
-    title.textContent = p.title || '';
-    meta.textContent = [p.place, p.year].filter(Boolean).join(' · ');
+    title.textContent = p.caption || series.title;
+    meta.textContent = [p.place || series.place, p.year || series.year].filter(Boolean).join(' · ');
     thumbs.replaceChildren(...photos.map((t, k) =>
       el('button', { type: 'button', 'aria-label': `Photo ${k + 1}`, 'aria-current': k === index ? 'true' : null, onclick: () => show(k) },
         t.src ? el('img', { src: t.src, alt: '' }) : null)));
   }
 
-  function open(i) {
+  function open(s, i = 0) {
+    series = s;
     lastFocus = document.activeElement;
+    overlay.setAttribute('aria-label', `${s.title} gallery`);
     show(i);
     overlay.hidden = false;
     document.body.style.overflow = 'hidden';
