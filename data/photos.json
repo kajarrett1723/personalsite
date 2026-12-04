@@ -1,4 +1,27 @@
 [
+  {
+    "title": "Kamakura",
+    "place": "Kamakura, JP",
+    "year": 2024,
+    "cover": "images/photos/kamakura/kamakura-05.jpg",
+    "photos": [
+      { "src": "images/photos/kamakura/kamakura-05.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/kamakura/kamakura-06.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/kamakura/kamakura-07.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/kamakura/kamakura-08.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/kamakura/kamakura-09.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/kamakura/kamakura-10.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/kamakura/kamakura-11.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/kamakura/kamakura-14.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/kamakura/kamakura-15.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/kamakura/kamakura-01.jpg", "alt": "Kamakura" },
+      { "src": "images/photos/kamakura/kamakura-19.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/kamakura/kamakura-20.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/kamakura/kamakura-21.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/kamakura/kamakura-04.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/kamakura/kamakura-22.jpg", "alt": "Tokyo" }  
+    ]
+  },
     {
     "title": "Nagano",
     "place": "Nagano, JP",
@@ -8,7 +31,7 @@
       { "src": "images/photos/nagano/nagano-01.jpg", "alt": "Nagano" },
       { "src": "images/photos/nagano/nagano-04.jpg", "alt": "Nagano" },
       { "src": "images/photos/nagano/nagano-05.jpg", "alt": "Nagano" },
-      { "src": "images/photos/nagano/nagano-06.jpg", "alt": "London" },
+      { "src": "images/photos/nagano/nagano-06.jpg", "alt": "Nagano" },
       { "src": "images/photos/nagano/nagano-07.jpg", "alt": "Nagano" },
       { "src": "images/photos/nagano/nagano-08.jpg", "alt": "Nagano" },
       { "src": "images/photos/nagano/nagano-09.jpg", "alt": "Nagano" },
