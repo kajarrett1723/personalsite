@@ -1,5 +1,20 @@
 [
   {
+    "title": "Durham, Chicago & NYC",
+    "place": "United States",
+    "year": 2024,
+    "cover": "images/photos/usa/chicago-05.jpg",
+    "photos": [
+      { "src": "images/photos/usa/durham-01.jpg", "alt": "Durham" },
+      { "src": "images/photos/usa/durham-02.jpg", "alt": "Durham" },
+      { "src": "images/photos/usa/durham-03.jpg", "alt": "Durham" },
+      { "src": "images/photos/usa/chicago-04.jpg", "alt": "Chicago" },
+      { "src": "images/photos/usa/chicago-05.jpg", "alt": "Chicago" },
+      { "src": "images/photos/usa/nyc-07.jpg", "alt": "New York City" },
+      { "src": "images/photos/usa/nyc-08.jpg", "alt": "New York City" }
+    ]
+  },
+  {
     "title": "Kamakura",
     "place": "Kamakura, JP",
     "year": 2024,
