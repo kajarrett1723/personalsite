@@ -1,4 +1,31 @@
 [
+    {
+    "title": "Nagano",
+    "place": "Nagano, JP",
+    "year": 2024,
+    "cover": "images/photos/nagano/nagano-05.jpg",
+    "photos": [
+      { "src": "images/photos/nagano/nagano-01.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-04.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-05.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-06.jpg", "alt": "London" },
+      { "src": "images/photos/nagano/nagano-07.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-08.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-09.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-10.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-11.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-14.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-15.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-18.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-19.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/nagano/nagano-20.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/nagano/nagano-21.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/nagano/nagano-22.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-23.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-24.jpg", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-25.jpg", "alt": "Tokyo" }      
+    ]
+  },
   {
     "title": "England",
     "place": "England, UK",
