@@ -1,5 +1,29 @@
 [
-    {
+  {
+    "title": "England",
+    "place": "England, UK",
+    "year": 2023,
+    "cover": "images/photos/england/Westlands-02.jpg",
+    "photos": [
+      { "src": "images/photos/england/Bath-01.jpg", "alt": "Bath" },
+      { "src": "images/photos/england/Westlands-02.jpg", "alt": "Westlands" },
+      { "src": "images/photos/england/London-03.jpg", "alt": "London" }
+    ]
+  },
+  {
+    "title": "New York City",
+    "place": "New York, NY",
+    "year": 2023,
+    "cover": "images/photos/nyc/nyc-02.jpg",
+    "photos": [
+      { "src": "images/photos/nyc/nyc-01.jpg", "alt": "Divya" },
+      { "src": "images/photos/nyc/nyc-02.jpg", "alt": "Tacos" },
+      { "src": "images/photos/nyc/nyc-03.jpg", "alt": "Wburg" },
+      { "src": "images/photos/nyc/nyc-04.jpg", "alt": "Domino Park" },
+      { "src": "images/photos/nyc/nyc-05.jpg", "alt": "Picnic" }
+    ]
+  }, 
+  {
     "title": "Tokyo & Kyoto",
     "place": "Japan",
     "year": 2023,
@@ -38,7 +62,7 @@
     ]
   },
   {
-    "title": "New York",
+    "title": "New York City",
     "place": "New York, NY",
     "year": 2021,
     "cover": "images/photos/new-york/new-york-03.jpg",
