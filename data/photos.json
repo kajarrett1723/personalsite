@@ -1,62 +1,22 @@
 [
   {
-    "title": "New York",
-    "place": "New York, NY",
-    "year": 2026,
-    "cover": "images/photos/newyork/ny-05.jpg",
-    "photos": [
-      { "src": "images/photos/newyork/ny-01.jpg", "alt": "NYC" },
-      { "src": "images/photos/newyork/ny-04.jpg", "alt": "NYC" },
-      { "src": "images/photos/newyork/ny-05.jpg", "alt": "Ithaca" },
-      { "src": "images/photos/newyork/ny-06.jpg", "alt": "NYC" },
-      { "src": "images/photos/newyork/ny-07.jpg", "alt": "NYC" },
-      { "src": "images/photos/newyork/ny-08.jpg", "alt": "Ithaca" },
-      { "src": "images/photos/newyork/ny-10.jpg", "alt": "NYC" },
-      { "src": "images/photos/newyork/ny-11.jpg", "alt": "NYC" },
-      { "src": "images/photos/newyork/ny-14.jpg", "alt": "NYC" },
-      { "src": "images/photos/newyork/ny-16.jpg", "alt": "NYC" },
-      { "src": "images/photos/newyork/ny-17.jpg", "alt": "Ithaca" },
-      { "src": "images/photos/newyork/ny-18.jpg", "alt": "NYC" }
-    ]
-  },
-  {
     "title": "CROP Designs",
     "place": "Raleigh, NC",
     "year": 2026,
     "cover": "images/photos/crop/crop-05.jpg",
     "photos": [
       { "src": "images/photos/crop/crop-01.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-04.jpg", "alt": "CROP Designs" },
       { "src": "images/photos/crop/crop-05.jpg", "alt": "CROP Designs" },
       { "src": "images/photos/crop/crop-06.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-07.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-08.jpg", "alt": "CROP Designs" },
       { "src": "images/photos/crop/crop-09.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-10.jpg", "alt": "CROP Designs" },
       { "src": "images/photos/crop/crop-11.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-14.jpg", "alt": "CROP Designs" },
       { "src": "images/photos/crop/crop-15.jpg", "alt": "CROP Designs" },
       { "src": "images/photos/crop/crop-16.jpg", "alt": "CROP Designs" },
       { "src": "images/photos/crop/crop-17.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-18.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-19.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-20.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-21.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-22.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-23.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-24.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-25.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-26.jpg", "alt": "CROP Designs" },
       { "src": "images/photos/crop/crop-27.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-28.jpg", "alt": "CROP Designs" },
       { "src": "images/photos/crop/crop-29.jpg", "alt": "CROP Designs" },
       { "src": "images/photos/crop/crop-30.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-31.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-32.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-33.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-34.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-35.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-36.jpg", "alt": "CROP Designs" }     
+      { "src": "images/photos/crop/crop-35.jpg", "alt": "CROP Designs" }    
     ]
   },
   {
