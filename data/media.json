@@ -3,16 +3,13 @@
     "title": "Collage",
     "year": "Ongoing",
     "photos": [
-      { "src": "images/media/collage/collage-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/collage/collage-02.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/collage/collage-03.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/collage/collage-04.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/collage/collage-05.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/collage/collage-06.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/collage/collage-07.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/collage/collage-08.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/collage/collage-09.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/collage/collage-10.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
+      { "src": "images/media/collage/collage-01.jpg", "alt": "Collage", "caption": "Take One, paper" },
+      { "src": "images/media/collage/collage-02.jpg", "alt": "Collage", "caption": "Take Two, paper" },
+      { "src": "images/media/collage/collage-03.jpg", "alt": "Collage", "caption": "'That Works!', paper" },
+      { "src": "images/media/collage/collage-05.jpg", "alt": "Collage", "caption": "'Hands', paper" },
+      { "src": "images/media/collage/collage-06.jpg", "alt": "Collage", "caption": "'Podcast', paper" },
+      { "src": "images/media/collage/collage-07.jpg", "alt": "Collage", "caption": "Part One, paper" },
+      { "src": "images/media/collage/collage-08.jpg", "alt": "Collage", "caption": "Part Two, paper" }
     ]
   },
     {
@@ -31,15 +28,15 @@
     "title": "Scan",
     "year": "2026",
     "photos": [
-      { "src": "images/media/scans/scan-09.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-01.jpeg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-02.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-03.jpeg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-04.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-05.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-06.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-07.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/scans/scan-08.png", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
+      { "src": "images/media/scans/scan-09.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
+      { "src": "images/media/scans/scan-01.jpeg", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
+      { "src": "images/media/scans/scan-02.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
+      { "src": "images/media/scans/scan-03.jpeg", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
+      { "src": "images/media/scans/scan-04.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
+      { "src": "images/media/scans/scan-05.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
+      { "src": "images/media/scans/scan-06.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
+      { "src": "images/media/scans/scan-07.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
+      { "src": "images/media/scans/scan-08.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" }
     ]
   },
   {
@@ -47,10 +44,10 @@
     "place": "Parcel Art",
     "year": 2022,
     "photos": [
-      { "src": "images/media/lino/lino-01.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/lino/lino-02.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/lino/lino-03.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" },
-      { "src": "images/media/lino/lino-04.jpg", "alt": "Describe what's in the piece", "caption": "[Piece title, materials]" }
+      { "src": "images/media/lino/lino-01.jpg", "alt": "linocut", "caption": "[Piece title, materials]" },
+      { "src": "images/media/lino/lino-02.jpg", "alt": "linocut", "caption": "[Piece title, materials]" },
+      { "src": "images/media/lino/lino-03.jpg", "alt": "linocut", "caption": "[Piece title, materials]" },
+      { "src": "images/media/lino/lino-04.jpg", "alt": "linocut", "caption": "[Piece title, materials]" }
     ]
   }
 ]
