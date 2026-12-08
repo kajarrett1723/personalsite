@@ -1,25 +1,5 @@
 [
   {
-    "title": "CROP Designs",
-    "place": "Raleigh, NC",
-    "year": 2026,
-    "cover": "images/photos/crop/crop-05.jpg",
-    "photos": [
-      { "src": "images/photos/crop/crop-01.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-05.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-06.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-09.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-11.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-15.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-16.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-17.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-27.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-29.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-30.jpg", "alt": "CROP Designs" },
-      { "src": "images/photos/crop/crop-35.jpg", "alt": "CROP Designs" }    
-    ]
-  },
-  {
     "title": "Chicago",
     "place": "Chicago, IL",
     "year": 2026,
