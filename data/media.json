@@ -44,10 +44,10 @@
     "place": "Parcel Art",
     "year": 2022,
     "photos": [
-      { "src": "images/media/lino/lino-01.jpg", "alt": "linocut", "caption": "[Piece title, materials]" },
-      { "src": "images/media/lino/lino-02.jpg", "alt": "linocut", "caption": "[Piece title, materials]" },
-      { "src": "images/media/lino/lino-03.jpg", "alt": "linocut", "caption": "[Piece title, materials]" },
-      { "src": "images/media/lino/lino-04.jpg", "alt": "linocut", "caption": "[Piece title, materials]" }
+      { "src": "images/media/lino/lino-01.jpg", "alt": "linocut", "caption": "Take One" },
+      { "src": "images/media/lino/lino-02.jpg", "alt": "linocut", "caption": "Take Two" },
+      { "src": "images/media/lino/lino-03.jpg", "alt": "linocut", "caption": "Take Three" },
+      { "src": "images/media/lino/lino-04.jpg", "alt": "linocut", "caption": "Take Four" }
     ]
   }
 ]
