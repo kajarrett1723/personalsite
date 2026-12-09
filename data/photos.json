@@ -87,7 +87,7 @@
     "title": "Bilbao",
     "place": "Bilbao, ES",
     "year": 2025,
-    "cover": "images/photos/bilbao/bilbao-04.jpg",
+    "cover": "images/photos/bilbao/bilbao-04.JPG",
     "photos": [
       { "src": "images/photos/bilbao/bilbao-01.JPG", "alt": "Bilbao" },
       { "src": "images/photos/bilbao/bilbao-02.JPG", "alt": "Bilbao" },
@@ -116,7 +116,7 @@
       { "src": "images/photos/usa/durham-13.JPG", "alt": "Durham" },
       { "src": "images/photos/usa/durham-14.JPG", "alt": "Durham" },
       { "src": "images/photos/usa/durham-16.JPG", "alt": "Durham" },
-      { "src": "images/photos/usa/durham-15.jpg", "alt": "Durham" },
+      { "src": "images/photos/usa/durham-15.JPG", "alt": "Durham" },
       { "src": "images/photos/usa/durham-17.jpg", "alt": "Durham" },
       { "src": "images/photos/usa/durham-18.jpg", "alt": "Durham" },
       { "src": "images/photos/usa/durham-19.jpg", "alt": "Durham" }
@@ -126,7 +126,7 @@
     "title": "Kamakura",
     "place": "Kamakura, JP",
     "year": 2024,
-    "cover": "images/photos/kamakura/kamakura-05.jpg",
+    "cover": "images/photos/kamakura/kamakura-05.JPG",
     "photos": [
       { "src": "images/photos/kamakura/kamakura-05.JPG", "alt": "Kamakura" },
       { "src": "images/photos/kamakura/kamakura-06.JPG", "alt": "Kamakura" },
@@ -141,7 +141,7 @@
       { "src": "images/photos/kamakura/kamakura-19.jpg", "alt": "Tokyo" },
       { "src": "images/photos/kamakura/kamakura-20.jpg", "alt": "Tokyo" },
       { "src": "images/photos/kamakura/kamakura-21.jpg", "alt": "Tokyo" },
-      { "src": "images/photos/kamakura/kamakura-04.jpg", "alt": "Tokyo" },
+      { "src": "images/photos/kamakura/kamakura-04.JPG", "alt": "Tokyo" },
       { "src": "images/photos/kamakura/kamakura-22.JPG", "alt": "Tokyo" }  
     ]
   },
@@ -152,7 +152,7 @@
     "cover": "images/photos/nagano/nagano-05.jpg",
     "photos": [
       { "src": "images/photos/nagano/nagano-01.jpg", "alt": "Nagano" },
-      { "src": "images/photos/nagano/nagano-04.JPG", "alt": "Nagano" },
+      { "src": "images/photos/nagano/nagano-04.jpg", "alt": "Nagano" },
       { "src": "images/photos/nagano/nagano-05.jpg", "alt": "Nagano" },
       { "src": "images/photos/nagano/nagano-06.jpg", "alt": "Nagano" },
       { "src": "images/photos/nagano/nagano-07.JPG", "alt": "Nagano" },
@@ -238,7 +238,7 @@
     "title": "New York City",
     "place": "New York, NY",
     "year": 2021,
-    "cover": "images/photos/new-york/new-york-03.jpg",
+    "cover": "images/photos/new-york/new-york-03.JPG",
     "photos": [
       { "src": "images/photos/new-york/new-york-01.jpg", "alt": "Tompkins Square Park" },
       { "src": "images/photos/new-york/new-york-02.jpg", "alt": "East Village" },
