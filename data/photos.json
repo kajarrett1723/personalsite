@@ -217,20 +217,20 @@
     "photos": [
       { "src": "images/photos/london/london-01.jpg", "alt": "Bloomsbury" },
       { "src": "images/photos/london/brighton-02.jpg", "alt": "Brighton Beach Pier"},
-      { "src": "images/photos/london/brighton-03.jpeg", "alt": "Brighton Beach" },
+      { "src": "images/photos/london/brighton-03.JPEG", "alt": "Brighton Beach" },
       { "src": "images/photos/london/brighton-04.jpg", "alt": "Brighton Beach" },
       { "src": "images/photos/london/brighton-05.jpg", "alt": "Brighton" },
-      { "src": "images/photos/london/london-06.jpeg", "alt": "Shoreditch" },
-      { "src": "images/photos/london/london-07.jpg", "alt": "Notting Hill" },
-      { "src": "images/photos/london/london-08.jpeg", "alt": "Trafalgar Square" },
-      { "src": "images/photos/london/london-09.jpeg", "alt": "St. James Park" },
+      { "src": "images/photos/london/london-06.JPEG", "alt": "Shoreditch" },
+      { "src": "images/photos/london/london-07.JPEG", "alt": "Notting Hill" },
+      { "src": "images/photos/london/london-08.JPEG", "alt": "Trafalgar Square" },
+      { "src": "images/photos/london/london-09.JPEG", "alt": "St. James Park" },
       { "src": "images/photos/london/cornwall-10.jpeg", "alt": "Newquay, Cornwall" },
       { "src": "images/photos/london/cornwall-11.jpg", "alt": "Newquay, Cornwall" },
-      { "src": "images/photos/london/cornwall-12.jpeg", "alt": "Newquay, Cornwall" },
-      { "src": "images/photos/london/cornwall-13.jpeg", "alt": "Newquay, Cornwall" },
-      { "src": "images/photos/london/cornwall-14.jpeg", "alt": "Newquay, Cornwall" },
+      { "src": "images/photos/london/cornwall-12.JPEG", "alt": "Newquay, Cornwall" },
+      { "src": "images/photos/london/cornwall-13.JPEG", "alt": "Newquay, Cornwall" },
+      { "src": "images/photos/london/cornwall-14.JPEG", "alt": "Newquay, Cornwall" },
       { "src": "images/photos/london/cornwall-15.jpg", "alt": "Newquay, Cornwall" },
-      { "src": "images/photos/london/cornwall-16.jpeg", "alt": "Newquay, Cornwall" }
+      { "src": "images/photos/london/cornwall-16.JPEG", "alt": "Newquay, Cornwall" }
 
     ]
   },

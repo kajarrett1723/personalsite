@@ -15,13 +15,13 @@
     {
     "title": "PARTS",
     "place": "Parcel Art",
-    "cover": "images/media/parts/part-03.jpeg",
+    "cover": "images/media/parts/part-03.JPEG",
     "year": 2026,
     "photos": [
-      { "src": "images/media/parts/part-01.jpeg", "alt": "Parcel Art", "caption": "monthly poem, linocut, and film photos" },
-      { "src": "images/media/parts/part-02.jpeg", "alt": "Parcel Art", "caption": "monthly poem, linocut, and film photos" },
-      { "src": "images/media/parts/part-03.jpeg", "alt": "Parcel Art", "caption": "monthly poem, linocut, and film photos" },
-      { "src": "images/media/parts/part-04.jpeg", "alt": "Parcel Art", "caption": "monthly poem, linocut, and film photos" }
+      { "src": "images/media/parts/part-01.JPEG", "alt": "Parcel Art", "caption": "monthly poem, linocut, and film photos" },
+      { "src": "images/media/parts/part-02.JPEG", "alt": "Parcel Art", "caption": "monthly poem, linocut, and film photos" },
+      { "src": "images/media/parts/part-03.JPEG", "alt": "Parcel Art", "caption": "monthly poem, linocut, and film photos" },
+      { "src": "images/media/parts/part-04.JPEG", "alt": "Parcel Art", "caption": "monthly poem, linocut, and film photos" }
     ]
   },
   {
@@ -29,9 +29,9 @@
     "year": "2026",
     "photos": [
       { "src": "images/media/scans/scan-09.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
-      { "src": "images/media/scans/scan-01.jpeg", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
+      { "src": "images/media/scans/scan-01.JPEG", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
       { "src": "images/media/scans/scan-02.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
-      { "src": "images/media/scans/scan-03.jpeg", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
+      { "src": "images/media/scans/scan-03.JPEG", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
       { "src": "images/media/scans/scan-04.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
       { "src": "images/media/scans/scan-05.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
       { "src": "images/media/scans/scan-06.png", "alt": "scanned ephemera", "caption": "scanned ephemera series" },
